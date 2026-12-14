@@ -1,0 +1,18 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><title>Bootyhole First • Coal Mine Arcade</title>
+<meta name=viewport content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#27192d">
+<style>
+@font-face{font-family:Title;src:url(@@luckiest-guy@@)}@font-face{font-family:Fat;src:url(@@lilita-one@@)}@font-face{font-family:Body;src:url(@@fredoka@@)}
+*{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;overscroll-behavior:none;box-sizing:border-box}
+html,body{background:#140e1d;margin:0;position:fixed;inset:0;overflow:hidden}body{display:flex;justify-content:center;align-items:center;color:#fff3cb;font:24px Fat, sans-serif}canvas{outline:none;display:block;flex:none}#load{position:fixed;background:#2a172d;display:grid;inset:0;place-content:center;text-align:center}#load b{font:48px Title, sans-serif;color:#ffcd48}#load span{animation:p 1s alternate infinite}@keyframes p{to{opacity:.45}} 
+</style></head><body>
+<canvas width=1280 height=720 role="application" aria-label="Bootyhole First. Play with mouse, touch, or keyboard. Enter to start, Escape to pause, H for help, M to toggle audio." tabindex="0"></canvas><div id=load><b>BOOTYHOLE FIRST</b><span>Opening the mine…</span></div>
+<script>@@engine@@
+</script><script>
+const DATA=@@sprites@@;
+const SONG="@@song@@";
+@@interface@@
+@@track@@
+@@game@@
+</script>
+<!-- @@licenses@@ -->
+</body></html>

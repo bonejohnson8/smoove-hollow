@@ -1,0 +1,62 @@
+SMOOVE HOLLOW    •    HOLLOW RADIO
+Eight instrumental MIDI scores
+
+In the game, choose “Auto by zone” to hear the music change as you travel.
+The stops below are a few places to hear each tune.
+
+Tracks 01–06 follow the six highest displayed view counts on the Songs
+page at https://smooveoffradio.com/ when this set was made. Track 07 is
+an extra pick from @boneGPT. The handles and view counts come from that
+listing. The track names are descriptive titles used in Smoove Hollow.
+
+01   Smoov Ride    ·    3m 35s
+     Possum Lanes and the Jubilee Pier wheel
+     @thedukeoftea    ·    #1 by views    ·    6M views
+     https://smooveoffradio.com/song/2129287712717119983
+
+02   It’s Over in 7/8    ·    3m 22s
+     Hog Mountain and Cart Run
+     @cube__lol    ·    #2 by views    ·    1.9M views
+     https://smooveoffradio.com/song/2130369014618550320
+
+03   I Serve Fries    ·    2m 56s
+     Crumbs’ Diner and the Night Market
+     @wyrmod    ·    #3 by views    ·    1.2M views
+     https://smooveoffradio.com/song/2130764385979072660
+
+04   Smoov Off    ·    1m 40s
+     Blackwater Lake and Saltwhistle Pier
+     @Oziwack    ·    #4 by views    ·    1.1M views
+     https://smooveoffradio.com/song/2124278104810017083
+
+05   Nightdrive    ·    0m 49s
+     Starfall Observatory and Glow Putt
+     @majestyurl    ·    #5 by views    ·    1M views
+     https://smooveoffradio.com/song/2124417144335331722
+
+06   Agartha Is Calling    ·    1m 45s
+     Kite Bluff and the Hot Springs
+     @jiggacapital    ·    #6 by views    ·    993k views
+     https://smooveoffradio.com/song/2125163748839305398
+
+07   Still Attached    ·    2m 45s
+     The title screen and Home
+     @boneGPT    ·    #22 by views    ·    306k views
+     https://smooveoffradio.com/song/2122732286277722221
+
+08   It’s Over    ·    1m 46s
+     Mine No. 1
+     Original miner theme MIDI from the Smoove Hollow project
+
+HOW THE SCORE WAS MADE
+
+For the seven radio selections, Basic Pitch tracked notes and attacks.
+Changes in energy across the frequency bands helped fit a pulse to the
+recording. Each arrangement puts the strongest melodic lines over a
+backing of bass, picked harmony, keys and percussion. Track 02 uses
+a 7/8 meter. These transcriptions are approximate, especially where
+several voices overlap. The game gives each arrangement its own sounds.
+
+Track 08 preserves the original project file, including its tempo changes,
+guitar picking and foot stomps. Every score is a Type 1 Standard MIDI
+File. Open one in a sequencer to listen to the parts separately.

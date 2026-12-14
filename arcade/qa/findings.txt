@@ -1,0 +1,32 @@
+Bootyhole First / Simulation notes
+==================================
+
+Run these commands from the qa directory with Node.
+
+  node props.js
+  node bots.js 1000
+  node adversarial.js 10000
+
+A run is a complete single-player course. The adversarial suite reuses
+1,000 distinct course seeds across 10 input policies. It checks that
+every row is resolved exactly once in order, actions cannot move the
+miner outside the lanes, and loot, losses and bonuses reconcile with
+the bank. Its independent ledger matched all 1,190,000 resolved rows.
+
+Reproduce the original slow-mash case with this command.
+
+  node adversarial.js 1 2
+
+This case loads seed 1, steers correctly 270 ms before each row and
+taps every 492 ms starting at 37 ms. Before the streak guard it scored
+3,940. With the guard it scored 661. The same policy beat 1,000 of
+1,000 tracks before the patch and none after. Repeating left and center
+on perfectly timed beats still won 20 of 1,000 tracks.
+
+The chart offset regression is at beat 83. The pickup and the musical
+accent both land at 71.556 s. The pre-fix beat clock read 82.643.
+
+On assertion failure, adversarial.js appends the case ID, course seed,
+policy, error and replay command here. These simulations exercise the
+local game engine only. They cannot establish behavior on all devices
+or rule out every possible input sequence.

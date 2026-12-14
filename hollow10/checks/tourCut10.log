@@ -1,0 +1,17 @@
+00.00 title 0 55
+02.75 walk 0 55
+05.50 frames7 117 50
+08.00 fish 0 60
+11.00 race 0 70
+14.50 pin 0 70
+18.00 frames7 619 90
+22.50 frames7 350 55
+25.25 frames7 895 70
+28.75 frames7 980 20
+29.75 frames7 1084 80
+33.75 bellframes 129 125
+40.00 porchFrames 333 143
+47.15 flight 8 97
+52.00 title 55 40
+{'programs': [], 'stream_groups': [], 'streams': [{'codec_name': 'h264', 'width': 1280, 'height': 720, 'r_frame_rate': '20/1', 'duration': '54.000000', 'nb_frames': '1080', 'side_data_list': [{}]}, {'codec_name': 'aac', 'sample_rate': '48000', 'channels': 2, 'r_frame_rate': '0/0', 'duration': '54.000000', 'nb_frames': '2533'}]}
+PASS full decode

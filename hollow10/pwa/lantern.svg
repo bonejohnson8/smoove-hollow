@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" height="512" width="512">
+<defs>
+  <radialGradient id="night" cx=".48" cy=".57" r=".7">
+    <stop stop-color="#1db8af"/><stop offset=".6" stop-color="#164462"/><stop offset="1" stop-color="#151533"/>
+  </radialGradient>
+  <radialGradient id="glass" cx=".48" cy=".68" r=".62">
+    <stop stop-color="#fff89c"/><stop offset=".19" stop-color="#fba93f"/>
+    <stop offset=".51" stop-color="#d58549"/><stop offset=".77" stop-color="#32708b"/><stop offset="1" stop-color="#154563"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#fff097"/><stop offset=".48" stop-color="#ffbf55"/><stop offset="1" stop-color="#ec733b"/>
+  </linearGradient>
+  <linearGradient id="glassEdge">
+    <stop stop-color="#87edf1"/><stop offset=".34" stop-color="#ebffeb"/><stop offset="1" stop-color="#56d8df"/>
+  </linearGradient>
+  <path id="glint" d="M0-25 Q3-3 20 0 Q3 3 0 25 Q-3 3-20 0 Q-3-3 0-25Z" fill="#fff9ae"/>
+  <g id="leaf">
+    <path d="M0 0C-86-1-94-59-98-88C-26-92 5-42 0 0Z" fill="#57dd96" stroke="#133342" stroke-width="9"/>
+    <path d="M-2-4L-62-62" stroke="#15947b" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</defs>
+<rect width="512" height="512" fill="url(#night)"/>
+<g fill="#ffde84">
+<circle cx="53" cy="243" r="5"/><circle cx="148" cy="51" r="7"/><circle cx="288" cy="43" r="5"/>
+<circle cx="409" cy="93" r="7"/><circle cx="448" cy="315" r="8"/><circle cx="41" cy="342" r="6"/>
+<circle cx="107" cy="313" r="4"/><circle cx="89" cy="125" r="5"/><circle cx="386" cy="451" r="5"/>
+</g>
+<use href="#glint" transform="translate(83 193) scale(1.5)"/><use href="#glint" transform="translate(418 157) scale(1.27)"/>
+<use href="#glint" transform="translate(458 244)"/><use href="#glint" transform="translate(74 373) scale(.86)"/>
+<use href="#leaf" transform="translate(173 424) rotate(10) scale(.9)"/><use href="#leaf" transform="translate(163 438) rotate(-21) scale(.74)"/>
+<use href="#leaf" transform="translate(356 417) rotate(-5) scale(-.94 .94)"/><use href="#leaf" transform="translate(366 427) rotate(28) scale(-.74 .74)"/>
+<ellipse cx="254" cy="445" rx="146" ry="25" fill="#0b223b" opacity=".6"/>
+<g stroke-linejoin="round" stroke-linecap="round" transform="rotate(-7 256 258)">
+  <path id="jar" d="M163 131L162 162Q125 181 125 224V388Q125 433 166 434H345Q387 434 387 388V224Q387 181 350 162L349 131Z" fill="url(#glass)" stroke="#102c44" stroke-width="39"/>
+  <path d="M163 131L162 162Q125 181 125 224V388Q125 433 166 434H345Q387 434 387 388V224Q387 181 350 162L349 131Z" fill="url(#glass)" stroke="url(#glassEdge)" stroke-width="17"/>
+  <path d="M148 220Q150 191 172 183M148 252V279M362 336V378Q362 406 333 408H297" fill="none" stroke="#efffed" stroke-width="13" opacity=".81"/>
+  <path d="M153 145L357 145" stroke="#151d35" stroke-width="26"/>
+  <rect x="144" y="85" width="224" height="57" rx="19" fill="url(#gold)" stroke="#42243d" stroke-width="13"/>
+  <path d="M177 106V121M209 106V121M241 106V121M273 106V121M305 106V121M337 106V121" fill="none" stroke="#a5522a" stroke-width="10"/>
+  <path d="M165 94H338" stroke="#fff493" stroke-width="7"/>
+  <use href="#glint" transform="translate(333 207) scale(.74)"/>
+  <use href="#glint" transform="translate(177 348) scale(.78)"/>
+  <g transform="rotate(21 256 291)" stroke="#40253c" stroke-width="10">
+    <path d="M240 241Q232 211 208 204M272 241Q284 211 301 206" fill="none"/>
+    <circle cx="207" cy="203" r="8" fill="#ffc648"/><circle cx="302" cy="205" r="8" fill="#ffc648"/>
+    <path d="M232 281Q137 242 175 312Q198 344 232 281ZM280 281Q375 242 337 312Q314 344 280 281Z" fill="#b4fff4"/>
+    <ellipse cx="256" cy="319" rx="44" ry="53" fill="#ffcb29"/>
+    <ellipse cx="256" cy="335" rx="32" ry="29" fill="#fff592" stroke="none"/>
+    <path d="M219 302Q256 319 293 302" fill="none"/>
+    <ellipse cx="256" cy="261" rx="57" ry="44" fill="#3c2843"/>
+    <g fill="white" stroke="none"><ellipse cx="234" cy="254" rx="8" ry="12"/><ellipse cx="278" cy="254" rx="8" ry="12"/></g>
+    <path d="M245 274Q256 286 267 274" stroke="#fff9d3" stroke-width="6" fill="none"/>
+    <path d="M220 269h7M285 269h7" fill="none" stroke="#ff9875" stroke-width="8"/>
+    <ellipse cx="271" cy="328" rx="9" ry="7" fill="#fff" stroke="none"/>
+  </g>
+</g>
+<use href="#glint" transform="translate(354 347) scale(.9)"/>
+</svg>

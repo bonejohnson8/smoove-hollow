@@ -1,0 +1,14 @@
+# Build outputs
+/Smoove-Hollow-*.html
+/Grand-Tour-Host.zip
+/hollow10/game.js
+/hollow10/node_modules/
+/hollow10/qa/fixtures/
+/hollow10/picture-show/
+*.tmp
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db

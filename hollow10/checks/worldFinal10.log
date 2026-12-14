@@ -1,0 +1,25 @@
+00-home        62 →   58 calls    166502 →  137746 tris   0 pixels changed ≥8/255
+01-mine        76 →   73 calls    134330 →  106690 tris   0 pixels changed ≥8/255
+02-fish        66 →   62 calls    147894 →  116638 tris   0 pixels changed ≥8/255
+03-race        63 →   63 calls    138270 →  113342 tris   0 pixels changed ≥8/255
+04-coast       65 →   57 calls    161308 →  104688 tris   0 pixels changed ≥8/255
+05-farm        64 →   61 calls    139340 →  106098 tris   0 pixels changed ≥8/255
+06-market      61 →   59 calls    169558 →  137770 tris   0 pixels changed ≥8/255
+07-union      102 →   96 calls    212108 →  182102 tris   0 pixels changed ≥8/255
+08-falls       51 →   49 calls    119840 →   84324 tris   0 pixels changed ≥8/255
+09-station     79 →   64 calls    214260 →  174462 tris   0 pixels changed ≥8/255
+10-home        45 →   40 calls    149468 →  105620 tris   0 pixels changed ≥8/255
+11-shop        72 →   66 calls    140588 →  110816 tris   0 pixels changed ≥8/255
+12-hall        57 →   55 calls    103174 →   73098 tris   0 pixels changed ≥8/255
+13-farm        85 →   59 calls    198552 →  113548 tris   0 pixels changed ≥8/255
+14-clock       58 →   58 calls     75294 →   75294 tris   0 pixels changed ≥8/255
+15-radio       82 →   82 calls    138394 →  138394 tris   0 pixels changed ≥8/255
+draw calls across 16 views 1088 → 1002  (-7.9%)
+triangles across 16 views 2408880 → 1880630  (-21.9%)
+00-home        49 →   48 calls    112888 →   84532 tris   0 pixels changed ≥8/255
+01-mine        57 →   57 calls    113840 →   89764 tris   0 pixels changed ≥8/255
+02-fish        57 →   56 calls    112158 →   87338 tris   0 pixels changed ≥8/255
+03-race        40 →   40 calls    106034 →   81106 tris   0 pixels changed ≥8/255
+04-coast       57 →   47 calls    131342 →   73406 tris   0 pixels changed ≥8/255
+draw calls across 5 views 260 → 248  (-4.6%)
+triangles across 5 views 576262 → 416146  (-27.8%)

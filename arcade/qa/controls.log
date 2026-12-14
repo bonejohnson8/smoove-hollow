@@ -1,0 +1,5 @@
+first hit [2.283668, 32, 1, 2.010068, 4.6007649646153716e-27]
+keyboard and pointer, score, replay, help and pause passed []
+phone {'w': 390, 'h': 844, 'b': {'x': 0.0078125, 'y': 75.3359375, 'width': 390, 'height': 693.328125, 'top': 75.3359375, 'right': 390.0078125, 'bottom': 768.6640625, 'left': 0.0078125}}
+[0, 0.454592, 'play', False]
+touch and resize passed []

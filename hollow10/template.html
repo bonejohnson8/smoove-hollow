@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Smoove Hollow • Grand Tour</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#203b3a"><style>
+%FONTS%
+*{box-sizing:border-box;user-select:none;-webkit-user-select:none;touch-action:none}
+body{margin:0;background:#14202a;color:#fff1d0;height:100vh;height:100dvh;overflow:hidden;display:grid;place-items:center;font:20px Body,sans-serif}
+main{background:#28524d;position:relative;z-index:1;width:min(100vw,177.77778vh);width:min(100vw,177.77778dvh);aspect-ratio:16/9;overflow:hidden;isolation:isolate}
+canvas,#loading,#cab{position:absolute;inset:0;width:100%;height:100%;display:block}
+#loading{position:fixed;display:grid;place-content:center;justify-items:center;text-align:center;z-index:9;color:#fff8e5;
+ background:radial-gradient(ellipse at 50% 39%,#423471 0,#231e49 37%,#100f24 100%);isolation:isolate}
+#loading svg{width:clamp(84px,21vmin,154px);margin-bottom:clamp(8px,2.1vmin,18px);overflow:visible;animation:float 2.3s ease-in-out infinite}
+#loading:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at center 41%,#ff955121,transparent 28%);z-index:-1}
+#loading b{color:#ffe9aa;font:clamp(32px,10.4vmin,70px)/1.12 Title,system-ui,sans-serif;text-shadow:0 .055em 0 #9f4d37}
+#loading span{margin-top:7px;font:clamp(15px,3.3vmin,20px)/1.4 Body,system-ui,sans-serif;max-width:min(88vw,430px);text-wrap:balance;overflow-wrap:anywhere}
+#loading a{display:none}
+#loading.error a{display:block;margin-top:16px;color:#272336;text-decoration:none;background:linear-gradient(#ffe396,#ffc358);padding:12px 34px;border-radius:25px;font:19px Fat,system-ui,sans-serif;touch-action:manipulation}
+#loading.error svg{animation:none}
+#loading.error{overflow:auto;align-content:safe center;touch-action:pan-y}
+@keyframes float{50%{transform:translateY(-6%) rotate(4deg)}}
+@media(prefers-reduced-motion:reduce){#loading svg{animation:none}}
+#cab{display:none;background:#231929;z-index:4;text-align:center}
+button{border:none;border-radius:20px;padding:.18em 1em;color:#fff6dc;background:#a84e39;font: min(2vw,3.3vh) Fat,sans-serif;cursor:pointer}
+iframe{position:absolute;inset:6.5% auto auto 3.25%;width:93.5%;height:93.5%;border:0}
+iframe.station{inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+aside{display:none;position:fixed;bottom:10%;max-width:75vw;font-size:4vw;text-align:center}
+body{overscroll-behavior:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+body.hand main{position:absolute;width:auto;height:auto;aspect-ratio:auto;inset:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0);background:#192444}
+body.hand #world{bottom:auto}
+body.hand #cab{display:none;top:23%;height:auto;aspect-ratio:16/9}
+body.hand #back{font-size:2.7vw}
+@media(orientation:landscape) and (pointer:coarse){main{width:min(calc(100vw - env(safe-area-inset-left,0) - env(safe-area-inset-right,0)),177.77778dvh)}}
+</style></head>
+<body><main><canvas id="world"></canvas><canvas id="hud" width="1280" height="720" aria-label="Smoove Hollow. Enter to start. WASD to walk, Space to interact, M for map, I for journal, R for radio. On a gamepad use the left stick, A to confirm, Menu for radio."></canvas>
+<div id="loading" role="status" aria-live="polite">
+<svg aria-hidden="true" viewBox="0 0 160 133" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="sprout" x2="0" y2="1"><stop stop-color="#abe887"/><stop offset="1" stop-color="#26b08b"/></linearGradient>
+  <radialGradient id="soot" cx=".55" cy=".29" r=".65"><stop stop-color="#533e59"/><stop offset="1" stop-color="#23172d"/></radialGradient>
+ </defs>
+ <path d="M80 53Q36 49 31 9Q70 9 80 45Q87 6 133 2Q126 43 80 53" fill="url(#sprout)"/>
+ <path d="M46 19L80 51L116 15L80 44Z" fill="#0f745b"/>
+ <ellipse cx="80" cy="81" rx="47" ry="45" fill="#ffb348"/>
+ <ellipse cx="80" cy="79" rx="45" ry="44" fill="url(#soot)"/>
+ <path d="M80 40L85 47L80 54L75 47Z M9 55Q9 67 0 68Q9 69 9 81Q10 69 18 68Q10 67 9 55M138 93Q138 107 129 108Q138 109 138 123Q139 109 147 108Q139 107 138 93M152 42Q152 52 145 53Q152 54 152 64Q153 54 159 53Q153 52 152 42" fill="#ffcf63"/>
+ <g fill="#fff6dd"><ellipse cx="64" cy="74" rx="11" ry="14"/><ellipse cx="96" cy="74" rx="11" ry="14"/></g>
+ <g fill="#22132f"><ellipse cx="65" cy="75" rx="6" ry="9"/><ellipse cx="95" cy="75" rx="6" ry="9"/></g>
+ <g fill="#fff"><circle cx="63" cy="71" r="2.5"/><circle cx="93" cy="71" r="2.5"/></g>
+ <g fill="#f56663"><ellipse cx="51" cy="88" rx="7" ry="4"/><ellipse cx="109" cy="88" rx="7" ry="4"/><ellipse cx="80" cy="89" rx="3.5" ry="4"/></g>
+ <g fill="#443452"><circle cx="45" cy="101" r="10"/><circle cx="115" cy="101" r="10"/></g>
+ <g fill="#f39a3f"><ellipse cx="61" cy="122" rx="10" ry="7"/><ellipse cx="99" cy="122" rx="10" ry="7"/></g>
+</svg>
+<b>Smoove Hollow</b><span>Warming up the mine carts…</span>
+<a href="">Try again</a></div>
+<div id="cab"><button id="back">Esc &nbsp; Leave the arcade</button></div><input type="file" id="import" accept=".json" hidden>
+</main>
+<input type="file" accept="video/*" id="film" hidden><script id="matinee" type="application/octet-stream">%FILM%</script>
+<script>window.CABINET=%CABINET%;</script><script>%CODE%</script></body></html>
